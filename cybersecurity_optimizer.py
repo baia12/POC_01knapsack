@@ -5,7 +5,7 @@
 # Graph    : drawn by tree_maker.py (must be in the same folder)
 #
 # Run:  python cybersecurity_optimizer.py
-#       python cybersecurity_optimizer.py upgrades.csv
+#       python cybersecurity_optimizer.py upgrades.csv 15000
 # CSV format (first line is the header):
 #       name,cost,benefit
 #       Firewall Upgrade,5000,80
@@ -171,6 +171,7 @@ def branch_and_bound(index, current_cost, current_benefit,
     tree[node_id]["order"] = visited_nodes
 
     # Update the best solution
+    # Equation (2.1): Objective function
 
     if current_benefit > best_benefit:
 
@@ -202,9 +203,10 @@ def branch_and_bound(index, current_cost, current_benefit,
     current_item = items[index]
 
     # BRANCH 1: INCLUDE the current security upgrade
+    #2. Equation (2.2): Budget constraint
 
     if current_cost + current_item["cost"] <= budget:
-
+        #Equation (2.3): Binary decision constraint
         selected.append(current_item)
 
         branch_and_bound(
@@ -416,6 +418,7 @@ def main():
 
             if budget_value < 0:
                 print("Budget cannot be negative.")
+                budget_value = None
                 continue
 
             break
