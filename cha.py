@@ -377,6 +377,7 @@ def main():
     # Get the CSV file (command line argument or typed in)
 
     filename = sys.argv[1] if len(sys.argv) > 1 else None
+    budget_value = int(sys.argv[2]) if len(sys.argv) > 2 else None
 
     while True:
 
@@ -407,10 +408,11 @@ def main():
     while True:
 
         try:
-
-            budget_value = int(
-                input("\nEnter available budget (RM): ")
-            )
+            if budget_value is None:
+                
+                budget_value = int(
+                    input("\nEnter available budget (RM): ")
+                )
 
             if budget_value < 0:
                 print("Budget cannot be negative.")
