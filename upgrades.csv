@@ -1,0 +1,7 @@
+name,cost,benefit
+Firewall Upgrade,5000,80
+EDR,4000,70
+MFA,2000,50
+Security Training,1500,30
+IDS,3500,60
+Backup System,4500,65
