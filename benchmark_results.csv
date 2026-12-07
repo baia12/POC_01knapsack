@@ -1,0 +1,6 @@
+dataset_file,dataset_size,trials,budget_rm,average_execution_time_ms,average_peak_memory_kb,average_visited_nodes,average_bound_pruned,average_over_budget_branches,optimal_benefit,total_cost
+upgrades_5.csv,5,5,8750,0.07801998872309923,3.7953125,12,2,5,140,7700
+upgrades_10.csv,10,5,17500,0.3637799993157387,30.5125,85,12,38,304,17000
+upgrades_15.csv,15,5,26250,0.177319988142699,13.23125,42,9,19,486,25900
+upgrades_20.csv,20,5,35000,2.956359984818846,176.83125,351,44,196,639,34900
+upgrades_25.csv,25,5,43750,44.909799995366484,2555.2390625,4208,326,2805,794,43600

@@ -379,8 +379,13 @@ def main():
     # Get the CSV file (command line argument or typed in)
 
     filename = sys.argv[1] if len(sys.argv) > 1 else None
-    budget_value = int(sys.argv[2]) if len(sys.argv) > 2 else None
+    budget_value = None
 
+    if len(sys.argv) > 2:
+        try:
+            budget_value = int(sys.argv[2])
+        except ValueError:
+            print("Invalid budget argument. Please enter it below.")
     while True:
 
         if filename is None:

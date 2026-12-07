@@ -1,8 +1,8 @@
 name,cost,benefit
-Firewall Upgrade,5000,80
-EDR,4000,70
-MFA,2000,50
-Security Training,1500,30
-IDS,3500,60
-Backup System,4500,65
-UIS System,4100,55
+Firewall Upgrade,4700,66
+EDR,3000,74
+MFA,3800,46
+Security Training,2500,44
+IDS,3500,35
+Backup System,9400,44
+SIEM System,5000,62
